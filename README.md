@@ -8,7 +8,8 @@ I’m a Computer Science student who enjoys building practical software, learnin
 - 🌱 Learning more about **Java, Web Development, Databases, Software Engineering & Cyber Security**
 - 💻 Interested in **Full-Stack Development, Backend Systems and Problem Solving**
 - 🧠 I like learning by building real projects
-- 📍 India
+- 📍 India  
+- 🎯 Interested in software development internships and practical project opportunities
 
 ---
 
@@ -78,7 +79,8 @@ A low-cost communication project using an Arduino, laser transmitter, LDR receiv
 
 If you're interested in technology, projects, or learning together, feel free to connect with me.
 
-**GitHub:** [@beladiyameet](https://github.com/beladiyameet)
+**GitHub:** [@beladiyameet](https://github.com/beladiyameet)  
+**LinkedIn:** [Meet Beladiya](https://www.linkedin.com/in/meet-beladiya-6a7a6026b/)
 
 ---
 
