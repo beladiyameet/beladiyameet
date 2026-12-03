@@ -42,7 +42,7 @@ I’m a Computer Science student who enjoys building practical software, learnin
 ### 🛒 Online Product Selling System
 A web-based e-commerce project with product management, shopping flow, cart functionality, user login, Cash on Delivery orders, and an admin panel.
 
-**Tech:** PHP • MySQL • HTML • CSS • JavaScript
+**Tech:** PHP • MySQL • HTML • CSS • JavaScript 
 
 ### 🚨 ResQLink
 A smart emergency response coordination system designed around SOS alerts, emergency information, hospitals, contacts, tracking, and administrative management.
