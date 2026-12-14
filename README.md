@@ -84,4 +84,4 @@ If you're interested in technology, projects, or learning together, feel free to
 
 ---
 
-> *Build. Learn. Improve. Repeat.* 
+> *Build. Learn. Improve. Repeat.* 🚀
